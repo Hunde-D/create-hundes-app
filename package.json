@@ -1,6 +1,6 @@
 {
   "name": "create-hundes-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A modern CLI to bootstrap Next.js or React Router apps with tRPC, shadcn/ui, and best practices built-in.",
   "bin": {
     "create-hundes-app": "./dist/index.js"
